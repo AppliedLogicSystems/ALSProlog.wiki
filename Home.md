@@ -1,3 +1,5 @@
+<meta http-equiv="refresh" content="0;URL='https://alsprolog.com/docs/'" />
+
 Welcome to the ALSProlog wiki!
 
 Work in progress: Conversion from the old ALS Manual.
